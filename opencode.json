@@ -1,0 +1,18 @@
+{
+    "mcp": {
+        "servers": {
+            "figcraft": {
+                "type": "local",
+                "command": [
+                    "C:/FigCraft/figcraft-cli.exe",
+                    "mcp",
+                    "--headless",
+                    "--automation-read-root",
+                    "C:/figcraft-agent",
+                    "--automation-write-root",
+                    "C:/figcraft-agent"
+                ]
+            }
+        }
+    }
+}
